@@ -1,0 +1,5 @@
+# 公司域名，仅在启用公司规则的配置中使用。
+# 配套策略为直连、系统 DNS、排除 Fake-IP。
+DOMAIN-SUFFIX,qihoo.net
+DOMAIN-SUFFIX,360.cn
+DOMAIN-SUFFIX,n.cn

@@ -1,0 +1,2 @@
+# 仅跳过 AI 专用转发，继续使用普通出口。不会强制客户端直连。
+# DOMAIN,download.example.com

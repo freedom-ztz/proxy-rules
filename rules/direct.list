@@ -1,0 +1,3 @@
+# 强制直连。每行一条，去掉示例前的 # 并替换域名即可。
+# DOMAIN,files.example.com
+# DOMAIN-SUFFIX,example.org

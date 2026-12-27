@@ -1,0 +1,33 @@
+# 与 openai、anthropic、google-deepmind 三个公共分类合并使用。
+# 保留部分公共分类只精确匹配的主机及其子域名。
+
+# OpenAI
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaiapps.com
+DOMAIN-SUFFIX,openaiusercontent.com
+DOMAIN-SUFFIX,chatgptusercontent.com
+
+# Gemini、NotebookLM、Vertex AI
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,notebooklm.googleapis.com
+DOMAIN-SUFFIX,geminicloudassist.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN-SUFFIX,gemini-api.google.com
+DOMAIN-SUFFIX,gemini.googleusercontent.com
+DOMAIN,gemini-pa.googleapis.com
+DOMAIN,bard.googleusercontent.com
+# 地区前缀与 aiplatform 之间是连字符，不能用子域名规则覆盖。
+DOMAIN-REGEX,^[a-z0-9-]+-aiplatform\.googleapis\.com$
+
+# 通用登录和认证服务也可能被非 AI 应用使用。
+DOMAIN,accounts.google.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,anthropic.auth0.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net

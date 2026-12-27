@@ -1,6 +1,8 @@
 # proxy-rules
 
-个人分流规则。公共分类交给社区维护，这里只记录需要补充或覆盖的域名。
+个人分流规则与运维交接。公共分类由社区项目维护，本仓库维护自定义域名及匹配测试。
+
+**换电脑或交给新 agent**　先读 [AGENTS.md](AGENTS.md) 和 [接手步骤](docs/start.md)。查看 [拓扑与配额](docs/fleet.md) · [账号管理](docs/accounts.md) · [分流排错](docs/routing.md) · [监控](docs/monitoring.md) · [升级与回滚](docs/maintenance.md) · [操作历史](docs/history.md)。
 
 所有订阅使用相同规则。客户端优先匹配自定义规则和公共分类，未匹配的流量默认直连。
 

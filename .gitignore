@@ -9,3 +9,14 @@
 *.log
 local/
 private/
+
+# Keep operator handoff files outside the public rules repository.
+proxy-rules-private/
+proxy-rules-private*.zip
+ssh_config
+known_hosts
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+__pycache__/

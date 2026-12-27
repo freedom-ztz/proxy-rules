@@ -1,12 +1,6 @@
-# 供规则生成器读取。账号与配置的对应关系留在部署端。
-version: 1
-geosite:
-  ai:
-    - openai
-    - anthropic
-    - google-deepmind
-profiles:
-  standard:
-    company: false
-  office:
-    company: true
+{
+  "version": 2,
+  "geosite": {"ai": ["openai", "anthropic", "google-deepmind"]},
+  "geoip": {"proxy": ["telegram"]},
+  "fallback": "DIRECT"
+}

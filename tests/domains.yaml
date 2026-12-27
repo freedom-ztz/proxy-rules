@@ -1,19 +1,18 @@
-# 仅核对自定义列表，未命中时继续匹配公共规则。
-# 格式为 [配置, 域名, 预期命中列表]，none 表示无自定义匹配。
-- [office, qihoo.net, company]
-- [office, www.qihoo.net, company]
-- [office, www.360.cn, company]
-- [office, n.cn, company]
-- [standard, qihoo.net, none]
-- [office, notqihoo.net, none]
-- [office, qihoo.net.example.org, none]
-- [standard, accounts.google.com, ai]
-- [office, not.accounts.google.com, none]
-- [standard, aiplatform.googleapis.com, ai]
-- [standard, us-central1-aiplatform.googleapis.com, ai]
-- [standard, foo.aiplatform.googleapis.com, ai]
-- [standard, us-central1-aiplatform.googleapis.com.example.org, none]
-- [standard, anthropic.auth0.com, ai]
-- [standard, cdn.workos.com, ai]
-- [standard, openaiapps.com, ai]
-- [standard, example.com, none]
+[
+  ["qihoo.net", "company"],
+  ["www.qihoo.net", "company"],
+  ["www.360.cn", "company"],
+  ["n.cn", "company"],
+  ["notqihoo.net", "none"],
+  ["qihoo.net.example.org", "none"],
+  ["accounts.google.com", "ai"],
+  ["not.accounts.google.com", "none"],
+  ["aiplatform.googleapis.com", "ai"],
+  ["us-central1-aiplatform.googleapis.com", "ai"],
+  ["foo.aiplatform.googleapis.com", "ai"],
+  ["us-central1-aiplatform.googleapis.com.example.org", "none"],
+  ["anthropic.auth0.com", "ai"],
+  ["cdn.workos.com", "ai"],
+  ["openaiapps.com", "ai"],
+  ["example.com", "none"]
+]
